@@ -1,0 +1,104 @@
+/*////////////// 3-section-My Project///////////////////*/
+
+.Projects {
+    margin-top: 100px;
+    padding: 80px 0;
+}
+
+.Projects h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 33px;
+    text-align: center;
+    height: 100px;
+    color: var(--color-white);
+    margin-bottom: 60px;
+}
+
+.Projects h1 span {
+    color: var(--color-purple);
+}
+
+.Projects .projects_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.Projects .projects_box img {
+
+    width: 45%;
+    border-radius: 30px;
+    border: 1px solid rgba(177, 111, 253, 0.3);
+    box-shadow: 0 0 10px var(--color-purple);
+    margin-bottom: 90px;
+    margin-inline-end: 20px;
+}
+
+.lite-mode .Projects .projects_box img {
+    box-shadow: 0 0 10px #5300b3;
+}
+
+.Projects .projects_box .text {
+
+    margin-left: 100px;
+    margin-inline-start: 100px;
+    width: calc(50% - 100px);
+}
+
+.Projects .projects_box .text h3 a {
+    font-size: 28px;
+    color: var(--color-white);
+    transition: 0.5s;
+}
+
+.Projects .projects_box .text h3 a:hover {
+    color: var(--color-purple);
+}
+
+.lite-mode .Projects .projects_box .text h3 a:hover {
+    color: #5300b3;
+}
+
+.Projects .projects_box .text p {
+    margin: 20px 0 30px;
+    line-height: 1.8;
+    font-size: 20px;
+    color: var(--color-p);
+}
+
+.Projects .projects_box .text .link {
+    display: block;
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--color-purple);
+    text-align: center;
+    line-height: 50px;
+    color: var(--color-white);
+    font-size: 20px;
+    background-color: var(--color-purple);
+    border-radius: 50%;
+    rotate: 45deg;
+    transition: 0.3s ease-in-out;
+}
+
+.lite-mode .Projects .projects_box .text .link {
+    background-color: #5300b3;
+    border: 1px solid #5300b3;
+}
+
+.lite-mode .Projects .projects_box .text .link i {
+    color: white;
+}
+
+.Projects .projects_box .text .link:hover {
+    scale: 1.1;
+    box-shadow: 0 0 10px #d6b1ff;
+}
+
+.Projects .projects_box.projects_box-2 {
+
+    flex-direction: row-reverse;
+}
+
+/*////////////// end 3-section-My Project///////////////////*/
